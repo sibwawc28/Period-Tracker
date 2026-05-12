@@ -17,10 +17,16 @@ Official raylib site: https://www.raylib.com/
 
 
 # How to use this template
-1. Download this folder 'period tracker' on your computer.
+1. Download this folder on your computer.
 2. Double click on the main.code-workspace file. This will open the template in VS Code.
 3. From the Explorer Window of VS Code, click on the periodtracker.cpp to open the source code.
 4. Press F5 on the keyboard to compile and run the program.
+
+![Login / Register](image.png)
+![Add Dates (for new user)](image-1.png)
+![Dashboard](image-2.png)
+![Diet Recommendation](image-3.png)
+
 
 
 
